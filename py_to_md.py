@@ -1,3 +1,7 @@
+"""
+Converts an arbitrary number of given python files into simple md files
+"""
+
 #!/usr/bin/env python3
 
 from sys import argv
